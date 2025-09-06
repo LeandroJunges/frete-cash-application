@@ -1,0 +1,13 @@
+import React from 'react';
+import { View } from 'react-native';
+
+import { styles } from './styles';
+import { Text } from 'react-native-paper';
+
+export function Home() {
+  return (
+    <View style={styles.container}>
+        <Text style={styles.text}>Home works</Text>
+    </View>
+  );
+}
